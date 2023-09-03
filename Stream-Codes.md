@@ -6,4 +6,4 @@ Stream codes are identifiers for a watch party. You can copy your stream code by
 
 Others can then join a watch party by entering this code in the initial screen:
 
-![Screenshot of the initial screen with a stream code in the input field](https://user-images.githubusercontent.com/28832235/188002742-aca9c09f-6468-4f53-aa2c-7fbd61362ab6.png)
+![Screenshot of the initial screen with a stream code in the input field](https://github.com/pojntfx/multiplex/assets/28832235/b15b32a2-cb89-4d91-a385-6242e81043e9)
