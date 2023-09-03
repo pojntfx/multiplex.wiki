@@ -1,1 +1,1 @@
-Welcome to the vintangle wiki!
+Welcome to the Multiplex wiki!
